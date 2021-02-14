@@ -42,29 +42,29 @@ The Application should:
 ## Valid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Miles to Feet | miles = 1.0 | 5280 | 5280 | ok |
-| 02 | Miles to Feet | miles = 2.0 | 10560 |  | |
-| 03 | Feet to Miles | feet = 5280 | 1.0 |  | |
-| 04 | Feet to Miles | feet = 10560 | 2.0 |  | |
-| 05 | Miles to Metres | miles = 1.0 | 1609.34 |  | |
-| 06 | Miles to Metres | miles = 1.0 | 3218.69 |  | |
-| 07 | Metres to Miles | metres = 1609.34 | 1.0 |  | |
-| 08 | Miles to Metres | metres = 3218.69 | 2.0 |  | |
-| 09 | Metres to Feet | metres = 1.0 | 3.28084 |  | |
-| 10 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
-| 11 | Feet to Metres | feet = 3.28084 | 1.0 |  | |
-| 12 | Feet to Metres | feet = 6.56168 | 2.0 |  | |
+| 01 | Miles to Feet | miles = 1.0 | 5280 | 5280 | Pass|
+| 02 | Miles to Feet | miles = 2.0 | 10560 | 10560  | Pass |
+| 03 | Feet to Miles | feet = 5280 | 1.0 | 1.0  | Pass |
+| 04 | Feet to Miles | feet = 10560 | 2.0 | 2.0  | Pass |
+| 05 | Miles to Metres | miles = 1.0 | 1609.34 | 1609.34  | Pass |
+| 06 | Miles to Metres | miles = 1.0 | 3218.69 | 3218.69  | Pass |
+| 07 | Metres to Miles | metres = 1609.34 | 1.0 | 1.0  | Pass |
+| 08 | Miles to Metres | metres = 3218.69 | 2.0 | 2.0  | Pass |
+| 09 | Metres to Feet | metres = 1.0 | 3.28084 | 3.28084  | Pass |
+| 10 | Metres to Feet | metres = 2.0 | 6.56168 | 6.56168  | Pass |
+| 11 | Feet to Metres | feet = 3.28084 | 1.0 | 1.0  | Pass |
+| 12 | Feet to Metres | feet = 6.56168 | 2.0 | 2.0  | Pass |
 
 ## Invalid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message |  | |
-| 02 | Invalid unit | choice = 55 | Error Message |  | |
-| 03 | Invalid number | choice = "miles" | Error Message |  | |
+| 01 | Invalid distance | miles = 1.0m | Error Message | Error Message from VS | System.FormatException: 'Input string was not in a correct format.' |
+| 02 | Invalid unit | choice = 55 | Error Message | Error Message | Error Message 'Invalid input' but program is still running with NoUnit as the chosen unit |
+| 03 | Invalid number | choice = "miles" | Error Message | Error Message  | Error Message 'Invalid input' but program is still running with NoUnit as the chosen unit  |
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Add more units to convert as the conversion is limited to three units only
+2. Need validation input to stop the program when there is an error
+3. Add an exit option on the menu.
+4. Multiple conversion. The conversion would continue until the user choose exit option 
+5. Improve the interface of the calculator
