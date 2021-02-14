@@ -29,15 +29,34 @@ The Application should:
 ![Activity Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01_ActivityDiagram.jpg)
 ## Design: UML Class Diagram (10 Marks)
 *The student should add a Class diagram of the completed App01 here*
-![App01 Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%20Classes.jpg)
-
-*This was completed in Visual Studio which cannot display the relationships and therefore gets less marks (2) than the same diagram completed in Visual Paradigm.*
+![App01 Class Diagram](https://github.com/BNU-Comp-Nerizza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01-Images/App01-UnitCon-ClassDiagram.png)
 ## Testing: Screen Shots (16 Marks)
-![Screen Shot](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/SS_MilesToFeet2.jpg)
-## Unit Testing (24 Marks)
-![Unit Testing](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/UnitTests-App01.jpg)
+_Miles to Feet_
 
-*This screen shot needs replacing by the students own unit testing*
+![Miles to Feet](https://github.com/BNU-Comp-Nerizza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01-Images/Miles%20to%20Feet%20Sample.png)
+
+_Feet to Miles_
+
+![Miles to Feet](https://github.com/BNU-Comp-Nerizza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01-Images/Feet%20to%20Miles%20Sample.png)
+
+_Miles to Meters_
+
+![Miles to Meters](https://github.com/BNU-Comp-Nerizza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01-Images/Miles%20to%20Meters%20Sample.png)
+
+_Meters to Miles_
+
+![Meters to Miles](https://github.com/BNU-Comp-Nerizza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01-Images/Meters%20to%20Miles%20Sample.png)
+
+_Feet to Meters_
+
+![Feet to Meters](https://github.com/BNU-Comp-Nerizza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01-Images/Feet%20to%20Meters%20Sample.png)
+
+_Meters to Feet_
+
+![Meters to Feet](https://github.com/BNU-Comp-Nerizza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01-Images/Meters%20to%20Feet%20Sample.png)
+
+## Unit Testing (24 Marks)
+![Unit Testing](https://github.com/BNU-Comp-Nerizza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01-Images/App01-UnitTesting.png)
 ## Testing: Black Box (30 Marks)
 ## Valid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
