@@ -3,8 +3,8 @@
 I was taught from a very early age on how to use computer which allows me to become more interested on the development of technology which is why I took IT in college. My college built the foundation of my IT knowledge and skills which it motivates me to learn more thus I purse the degree in Cybersecurity.
 ## CO453 Lesson : Thursday 10:00 Nick
 ## Course Work Assessment Part A
-1. [App01: Distance Converter]()   
-2. [App02: BMI Calculator]()   
+1. [App01: Distance Converter](https://github.com/BNU-Comp-Nerizza/ConsoleApps15/wiki/App01:-Distance-Converter)   
+2. [App02: BMI Calculator](https://github.com/BNU-Comp-Nerizza/ConsoleApps15/wiki/App02:-Body-Mass-Index-Calculator)   
 3. [App03: Student Marks]()   
 4. [App04: Social Network]()
 5. [App05: RPS Game]()
