@@ -30,33 +30,73 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### UML Activity Diagram
 ![Activity Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App02_ActivityDiagram.jpg)
 ### UML Class Diagram (10 Marks)
-*The student should add a full class diagram here*
+![Activity Diagram](https://github.com/BNU-Comp-Nerizza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App02-Images/App02-UMLdiagram.PNG)
 ## Testing
 ### Console Screen Shots (12 Marks)
-*The student should add one or more example screen shot(s) here which shows the application from start to finish*
-1. Starting the Application
-2. Inputting values
-3. Outputting results
-4. Displaying a message to BAME groups    
+Imperial Normal
 
-*Please replace these examples*    
-![BMI Calculator](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Console-BMI.jpg)    
+<img src="https://github.com/BNU-Comp-Nerizza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App02-Images/Imperial-Normal(Console).PNG" width="400" /> 
+
+Metric Underweight
+
+<img src="https://github.com/BNU-Comp-Nerizza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App02-Images/Metric-Underweight(Console).PNG" width="400" /> 
+
+Imperial Overweight
+
+<img src="https://github.com/BNU-Comp-Nerizza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App02-Images/Imperial-Overweight(Console).PNG" width="400" /> 
+
+Metric Obese Class I
+
+<img src="https://github.com/BNU-Comp-Nerizza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App02-Images/Metric-Obese1(Console).PNG" width="400" /> 
+
+Imperial Obese Class II
+
+<img src="https://github.com/BNU-Comp-Nerizza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App02-Images/Imperial-Obese2Console).PNG" width="400" /> 
+
+Metric Obese Class III
+
+<img src="https://github.com/BNU-Comp-Nerizza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App02-Images/Metric-Obese3(Console).PNG" width="400" /> 
+
+Console Validation
+
+<img src="https://github.com/BNU-Comp-Nerizza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App02-Images/Validation(Console).PNG" width="400" /> 
+
 ### Web Screen Shots (12 Marks)
-*Please replace these examples*    
+Web Homepage 
 
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Input.jpg" width="400" />    
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Menu.jpg" width=400" />    
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Output.jpg" width=400" />     
+<img src="https://github.com/BNU-Comp-Nerizza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App02-Images/WebApp-Homepage.PNG" width="400" />    
+
+
+Imperial Calculation
+
+
+<img src="https://github.com/BNU-Comp-Nerizza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App02-Images/WebApp-Imperial(Normal).PNG" width=400 /> 
+
+
+Imperial Result
+
+<img src="https://github.com/BNU-Comp-Nerizza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App02-Images/WebApp-Imperial(Normal)-Result.PNG" width=400/>
+
+
+Metric Calculation
+
+<img src="https://github.com/BNU-Comp-Nerizza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App02-Images/WebApp-Metric(Underweight).PNG" width=400 />
+
+Metric Result     
+
+<img src="https://github.com/BNU-Comp-Nerizza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App02-Images/WebApp-Metric(Underweight)-Result.PNG" width=400 />
+
+Console Validation
+
+<img src="https://github.com/BNU-Comp-Nerizza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App02-Images/WebApp-Validation.png" width="400" /> 
     
 ### BMI Chart Used
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
 ### Black Box **OR** Unit Tests (48 Marks)
-*The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
-*Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
+![Activity Diagram](https://github.com/BNU-Comp-Nerizza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App02-Images/App02-UnitTest.png)
 ## Evaluation (20 Marks)
-*The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Multiple calculation. The calculation would continue until the user choose exit option
+2. Improve the web interface by putting the result on the same page
+3. Add more input for the user including age or gender for more accurate calculation
+4. Add an exit option on the console menu
+5. Added suggestion on how to lose weight or gain weight for the underweight and overweight
