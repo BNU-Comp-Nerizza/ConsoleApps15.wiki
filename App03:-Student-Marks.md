@@ -65,7 +65,9 @@ The first version of this application will allow a tutor to enter a single mark 
 | 03 | Enter a mark for a student | marks = 0| 0 | 1.0  | Pass |
 | 04 | Enter a invalid mark for a student | mark = -1 | error message | error message | Pass |
 | 05 | Enter a invalid mark for a student | mark = 150 | error message | error message | Pass |
-| 06 | Enter a invalid mark for a student | mark = 88% | error message | error message | Pass |
+| 06 | Enter a invalid mark for a student | mark = 88% | error message | error message | Pass 
+
+
 ![Activity Diagram](https://github.com/BNU-Comp-Nerizza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03-Images/App03-BlackBox.PNG)
 ## Evaluation (20 Marks)
 1. Add a new feature to edit the name of the student that have been saved (COMPLETED)
