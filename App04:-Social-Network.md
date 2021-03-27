@@ -30,7 +30,16 @@ The user can:-
 ## Testing (18 marks)
 *Just add Screen Shots that cover all of the  Tests listed under Testing (9 tests) use as few screen shots as possible*
 ### Black Box Testing
-*NONE*
+## Testing: Black Box
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Enter a mark for a student | marks = 100 | 100| 100| Pass|
+| 02 | Enter a mark for a student | marks = 50| 50 | 50| Pass |
+| 03 | Enter a mark for a student | marks = 0| 0 | 0  | Pass |
+| 04 | Enter a invalid mark for a student | mark = -1 | error message | error message | Pass |
+| 05 | Enter a invalid mark for a student | mark = 150 | error message | error message | Pass |
+| 06 | Enter a invalid mark for a student | mark = 88% | error message | error message | Pass 
+
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
