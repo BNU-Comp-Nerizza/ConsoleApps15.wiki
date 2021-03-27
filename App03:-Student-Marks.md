@@ -60,9 +60,9 @@ The first version of this application will allow a tutor to enter a single mark 
 ## Testing: Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Enter a mark for a student | marks = 100 | 100| 5280 | Pass|
-| 02 | Enter a mark for a student | marks = 50| 50 | 10560  | Pass |
-| 03 | Enter a mark for a student | marks = 0| 0 | 1.0  | Pass |
+| 01 | Enter a mark for a student | marks = 100 | 100| 100| Pass|
+| 02 | Enter a mark for a student | marks = 50| 50 | 50| Pass |
+| 03 | Enter a mark for a student | marks = 0| 0 | 0  | Pass |
 | 04 | Enter a invalid mark for a student | mark = -1 | error message | error message | Pass |
 | 05 | Enter a invalid mark for a student | mark = 150 | error message | error message | Pass |
 | 06 | Enter a invalid mark for a student | mark = 88% | error message | error message | Pass 
