@@ -23,22 +23,52 @@ The user can:-
 8. Like and unlike a particular post.
 ## Design
 ### UML: Use Case Diagram (16 marks)
-*to be inserted by the student*
+![Activity Diagram](https://github.com/BNU-Comp-Nerizza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04-Images/App04-UMLDiagram.PNG)
 ### UML: Class Diagram (14 marks)
-*to be replaced by the student*
-![Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Inheritance.jpg)
+![Activity Diagram](https://github.com/BNU-Comp-Nerizza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04-Images/App04-ClassDiagram.PNG)
 ## Testing (18 marks)
-*Just add Screen Shots that cover all of the  Tests listed under Testing (9 tests) use as few screen shots as possible*
+### Console Version
+1. Add a message Post to the list of posts.
+<img src="https://github.com/BNU-Comp-Nerizza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04-Images/App04-Feature1.PNG" width="400" /> 
+
+2. Add a photo or image Post to the list of posts.
+<img src="https://github.com/BNU-Comp-Nerizza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04-Images/App04-Feature2.PNG" width="400" /> 
+
+3. Display all the posts with their comments and likes
+<img src="https://github.com/BNU-Comp-Nerizza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04-Images/App04-Feature3.PNG" width="400" /> 
+
+4. Display all the posts for a date/time period
+<img src="https://github.com/BNU-Comp-Nerizza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04-Images/App04-Feature4.PNG" width="400" /> 
+
+5. Display all the posts of a particular author
+<img src="https://github.com/BNU-Comp-Nerizza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04-Images/App04-Feature5.PNG" width="400" /> 
+
+6. Remove a particular post.
+<img src="https://github.com/BNU-Comp-Nerizza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04-Images/App04-Feature6.PNG" width="400" /> 
+
+7. Add comments to a particular post.
+<img src="https://github.com/BNU-Comp-Nerizza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04-Images/App04-Feature7.PNG" width="400" /> 
+
+8. Like and unlike a particular post.
+<img src="https://github.com/BNU-Comp-Nerizza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04-Images/App04-Feature8.PNG" width="400" /> 
+
+9. Validation 
+<img src="https://github.com/BNU-Comp-Nerizza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04-Images/App04-Validation.PNG" width="400" /> 
+
 ### Black Box Testing
 ## Testing: Black Box
+
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Enter a mark for a student | marks = 100 | 100| 100| Pass|
-| 02 | Enter a mark for a student | marks = 50| 50 | 50| Pass |
+| 01 | Post an Message | Message= "Good Evening!" | Message Posted | Message Posted| Pass|
+| 02 | Enter a mark for a student | marks = 50| Message Posted| Message Posted| Pass |
 | 03 | Enter a mark for a student | marks = 0| 0 | 0  | Pass |
 | 04 | Enter a invalid mark for a student | mark = -1 | error message | error message | Pass |
 | 05 | Enter a invalid mark for a student | mark = 150 | error message | error message | Pass |
-| 06 | Enter a invalid mark for a student | mark = 88% | error message | error message | Pass 
+| 06 | Enter a invalid mark for a student | mark = 150 | error message | error message | Pass |
+| 07 | Enter a invalid mark for a student | mark = 150 | error message | error message | Pass |
+| 08 | Enter a invalid mark for a student | mark = 150 | error message | error message | Pass |
+| 09 | Enter a invalid mark for a student | mark = 150 | error message | error message | Pass |
 
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
