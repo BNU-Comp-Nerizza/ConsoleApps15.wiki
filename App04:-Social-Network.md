@@ -61,14 +61,17 @@ The user can:-
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Post an Message | Message= "Good Evening!" | Message Posted | Message Posted| Pass|
-| 02 | Enter a mark for a student | marks = 50| Message Posted| Message Posted| Pass |
-| 03 | Enter a mark for a student | marks = 0| 0 | 0  | Pass |
-| 04 | Enter a invalid mark for a student | mark = -1 | error message | error message | Pass |
-| 05 | Enter a invalid mark for a student | mark = 150 | error message | error message | Pass |
-| 06 | Enter a invalid mark for a student | mark = 150 | error message | error message | Pass |
-| 07 | Enter a invalid mark for a student | mark = 150 | error message | error message | Pass |
-| 08 | Enter a invalid mark for a student | mark = 150 | error message | error message | Pass |
-| 09 | Enter a invalid mark for a student | mark = 150 | error message | error message | Pass |
+| 02 | Post an Image | Image= "lol.jpg" Caption= "So Funny :D"| Message Posted| Message Posted| Pass |
+| 03 | Display All Post | No data entered | Ouput all post | Ouput all post | Pass |
+| 04 | Display all the posts for a date/time period | Date="march" | Ouput all post from march | Ouput all post from march | Pass |
+| 05 | Display all the posts of a particular author | Author= "Nerizza" | Ouput all post by Nerizza | Ouput all post by Nerizza | Pass |
+| 06 | Remove a particular post | id=2 | removed post | removed post | Pass |
+| 07 | Adding comment to post 1 | comment= "Hello there" | comment posted | comment posted | Pass |
+| 08 | Like post 3| enter "like" | post liked, like plus 1 | post liked, like plus 1| Pass |
+| 09 | Enter a invalid number for a post| id = 0| error message | error message | Pass |
+| 10 | Enter a invalid number for a post| id = -1 | error message | error message | Pass |
+| 11 | Enter a invalid choice for a like| date entered= 1| error message | error message | Pass |
+| 12 | unlike post with 0 like| unlike| no changes | no changes | Pass |
 
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
