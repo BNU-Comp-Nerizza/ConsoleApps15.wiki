@@ -75,8 +75,8 @@ The user can:-
 
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Improvement: Add a web version of the application
+2. Improvement: Add a profile for each user
+3. Improvement: Add a method to check the most like posts
+4. Limitation in Console: Cannot view the image
+5. Improvement: User can post video 
