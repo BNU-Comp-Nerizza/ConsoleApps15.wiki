@@ -25,13 +25,13 @@ By far the simplest game to go for is one where each sprite is simply a single i
 PLEASE GET A GAME WORKING WITH SIMPLE SPRITES FIRST AND THEN ADD ONE OR MORE OF THESE EXTENSIONS.
 The majority of the marks > 70% are for a simple working game.
 
-#  Background/ Theme:
+#  Background/ Theme
 
 1. Game theme would be a mesozoic era, the background would be a combination of nature and sky. 
 2. Game sound effect includes background music and explosion sound effect 
 3. Game style would be 2D game 
 
-## Sample Images: 
+## Sample Images
 ### Game Background
 ![MonoGame](https://github.com/BNU-Comp-Nerizza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05-Images/RPG-background.png)
 ### Menu Background
