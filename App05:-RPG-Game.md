@@ -1,47 +1,49 @@
 # Introduction
-This app will a create a simple 2D game similar to PacMan where the player moves a character around the screen eating, picking up or shooting some item, whilst other actors (objects that also move around) hinder or get in the way of the player's character completing their mission.    
+The [Dragon Vs Dino (DVD)](https://github.com/BNU-Comp-Nerizza/App05Mono) game is a simple 2D game similar to a space shooter game but the theme was changed into a Dragon and Dinosaur instead. The player moves a character around the screen and kills and enemy to gain a score and win the game.
 
-The app must be developed using Visual Studio, C# and [MonoGame](https://www.monogame.net/) for any suitable platform such as Mobile Phone, Tablet, Games Console or Desktop using IOS, Android, Windows, Linux, PS4, XBox.  
+The app was be developed using Visual Studio, C# and [MonoGame](https://www.monogame.net/) for any suitable platform such as Mobile Phone, Tablet, Games Console or Desktop using IOS, Android, Windows, Linux, PS4, XBox.  
 
 # General Requirements (16 Marks) 
-1. The game must contain the following general features
-2. The player has 3 lives at the start of the game
-3. The player can move “dragon” to destroy using bullets the enemy's dinosaur
-4. The dinosaur can spawn randomly within the game 
-5. The player can score when they destroy the dinosaur.
-6. If the player collide with the dinosaur it would decrease the player’s health
-7. Game has only 1 level.
-8. Objective is to kill all dinosaurs as many as possible. 
+The game contains the following general features:
+
+1. The player has 5 lives at the start of the game
+2. The player can move “dragon” to destroy the enemy's dinosaur using bullets 
+3. The dinosaur can spawn randomly within the game 
+4. The player can score when they destroy the dinosaur.
+5. If the player collide with the dinosaur it would decrease the player’s health
+6. Game has only 1 level.
+7. Objective is to kill all dinosaurs as many as possible and reach the score points 25 to win.
+8. When the player has 0 health, it will end the game. 
 
 #  Extra Features
-By far the simplest game to go for is one where each sprite is simply a single image, and the player controlling the player sprite can only move in 2 or 4 directions.  The following extra features are ranked in order of difficulty.
-1. Player or other Sprite moves in all directions.
-2. Sprites with a single animation
-3. Sprites with one animation for each of 4 directions.
-4. Sprites with unlimited animations.
-5. Firing projectiles or spawning enemies.
-6. Spawning animated enemies.     
-
-PLEASE GET A GAME WORKING WITH SIMPLE SPRITES FIRST AND THEN ADD ONE OR MORE OF THESE EXTENSIONS.
-The majority of the marks > 70% are for a simple working game.
+1. Firing projectiles or spawning enemies. 
+2. Game has splash screen/ menu screen
 
 #  Background/ Theme
+**Game theme** : Mesozoic era.
 
-1. Game theme would be a mesozoic era, the background would be a combination of nature and sky. 
-2. Game sound effect includes background music and explosion sound effect 
-3. Game style would be 2D game 
+**Game Style**: 2D Game.
+
+**Game Background Image**: A combination of nature(Mountains) and sky. 
+
+**Game Background Music**: [Klee! by PikaSonic](https://www.youtube.com/watch?v=4bdGu7HF0yw&list=LL&index=13)
+
+**Game Background Soundeffect**: Explosion from the Game Drag'n'Boom.
 
 ## Sample Images
 ### Game Background
 ![MonoGame](https://github.com/BNU-Comp-Nerizza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05-Images/RPG-background.png)
 ### Menu Background
-![MonoGame](https://github.com/BNU-Comp-Nerizza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05-Images/SpalshBG.png)
-### Player and Enemy Sprite
-![MonoGame](https://github.com/BNU-Comp-Nerizza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05-Images/BlueDragonFlying.png)
-![MonoGame](https://github.com/BNU-Comp-Nerizza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05-Images/Pterodactyl.png)
+![MonoGame](https://github.com/BNU-Comp-Nerizza/App05Mono/blob/master/App05Mono/Content/RPG-Menubackground.png)
+### Player Sprite
+![MonoGame](https://github.com/BNU-Comp-Nerizza/App05Mono/blob/master/App05Mono/Content/GreenDragon.png)
+### Enemy Sprite
+![MonoGame](https://github.com/BNU-Comp-Nerizza/App05Mono/blob/master/App05Mono/Content/Enemy.png)
+### Bullet Sprite
+![MonoGame](https://github.com/BNU-Comp-Nerizza/App05Mono/blob/master/App05Mono/Content/Bullet.png)
 
 # Game Use Case Diagram (20 Marks)
-![MonoGame](https://github.com/BNU-Comp-Nerizza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05-Images/App05-UMLDiagram.PNG)
+![MonoGame](https://github.com/BNU-Comp-Nerizza/App05Mono/blob/master/App05Mono/ImagesDocumentation/App05-UMLDiagram(New).png)
 # Use Case Descriptions (20 Marks)
 1. Run the Game - It would load the game menu background and buttons which links to different selections.
 2. Select from menu - The player must select between Start Game option or Exit Game option. 
@@ -58,19 +60,55 @@ The majority of the marks > 70% are for a simple working game.
 13. Collide to dragon - if the enemy dragon collided with the player’s dragon it would decrement the player’s health; if the health is less than 3 the game would end
 
 # Game Class Diagram (20 marks)
-*This must be reverse engineered after coding is completed*
+![MonoGame](https://github.com/BNU-Comp-Nerizza/App05Mono/blob/master/App05Mono/ImagesDocumentation/App05-ClassDiagram.PNG)
 # Game Testing
+## Testing: Black Box
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Add a background image | No data entered | Background image is loaded | Background image is loaded | Pass |
+| 02 | Add a background music | No data entered | Background music is loaded | Background music is loaded | Pass |
+| 03 | Add dragon sprite | No data entered | Dragon sprite is loaded | Dragon sprite is loaded  | Pass |
+| 04 | Move dragon up using W key | Key=W | Dragon moving up | Dragon did not move | Fail |
+| 05 | Move dragon up using W key | Key=W | Dragon moving up | Dragon moving up | Pass |
+| 06 | Move dragon down using S key | Key=S | Dragon moving down | Dragon moving down | Pass |
+| 07 | Move dragon forward using D key | Key=D | Dragon moving forward | Dragon moving forward | Pass |
+| 08 | Move dragon backward using A key | Key=A | Dragon moving backward | Dragon moving backward | Pass |
+| 09 | Add bullet sprite | No date entered | Bullet sprite is loaded | Bullet sprite is loaded | Pass |
+| 10 | Fire bullet | Key= Space Bar | Dragon are firing bullet | Bullets are not loading | Fail |
+| 11 | Fire bullet | Key= Space Bar |  Dragon are firing bullet | Pass |
+| 12 | Add enemy sprite | No data entered | Enemy sprite is loaded | Enemy sprite is loaded | Pass |
+| 13 | Enemy spawning randonly | No data entered | Enemy spawning and moving | Enemy spawning but not moving | Fail |
+| 14 | Enemy spawning randonly | No data entered | Enemy spawning and moving | Enemy spawning and moving | Pass |
+| 15 | Adding Menu Background image | No data entered | Menu background image is loaded | Menu background image is loaded | Pass |
+| 16 | Adding button sprite | No data entered | Button sprite is loaded | Button sprite is loaded | Pass |
+| 17 | Selecting New Game Button | No data entered | The Game State is loaded | The Game State is loaded | Pass |
+| 18 | Selecting Quit Game Button | No data entered | Exit Game | Exit Game | Pass |
+| 19 | Check collision between enemy and dragon | No data entered | Dragon Health is decreasing | No Changes | Fail |
+| 20 | Check collision between enemy and dragon | No data entered | Dragon Health is decreasing | Dragon Health is decreasing | Pass |
+| 21 | Check collision between enemy and bullet | No data entered | Dragon Score is increasing | No Changes | Fail |
+| 22 | Check collision between enemy and bullet | No data entered | Dragon Score is increasing | Dragon Score is increasing | Pass |
+| 23 | Check collision between enemy and dragon | No data entered | Health is 0. Game ended | Health is 0. Game ended | Pass |
+| 24 | Check collision between enemy and dragon | No data entered | Score is 25. Win Game | Score is 25. Win Game | Pass |
+| 25 | Adding Sound Effect for collision | No data entered | Soundeffect is playing | Error Message. Soundeffect is not loading | Fail |
+| 26 | Adding Sound Effect for collision | No data entered | Soundeffect is playing | Soundeffect is playing | Pass |
+| 27 | Adding reload button | No data entered | Reload button is loaded | Reload button is loaded | Pass |
 ## Example Finished Game
-![Andrei's 3rd Game](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05Template.JPG)
 ## Screen Shots (16 Marks)
-*At least 4 screen shots Game start, middle and ending (win and lose)*
+### Game Start
+![MonoGame](https://github.com/BNU-Comp-Nerizza/App05Mono/blob/master/App05Mono/ImagesDocumentation/GameSC(Start).png)
+### Game Middle
+![MonoGame](https://github.com/BNU-Comp-Nerizza/App05Mono/blob/master/App05Mono/ImagesDocumentation/GameSC(Middle).png)
+### Game End (Win)
+![MonoGame](https://github.com/BNU-Comp-Nerizza/App05Mono/blob/master/App05Mono/ImagesDocumentation/GameSC(Win).png)
+### Game End (Lose)
+![MonoGame](https://github.com/BNU-Comp-Nerizza/App05Mono/blob/master/App05Mono/ImagesDocumentation/GameSC(Lose).png)
 ## Game Walkthrough (46 Marks awarded in Testing)
 *A live demonstration or video of winning the game*
 *An live demonstration or video example of loosing the game*
 # Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Improvement: Game need more level or difficulty
+2. Improvement: Game need more variety of enemies
+3. Improvement: Need to add animation to the sprites
+4. Improvement: Add retry button when the game ends 
+5. Improvement: Game need 2 or more players 
