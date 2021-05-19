@@ -106,7 +106,6 @@ The game contains the following general features:
 *A live demonstration or video of winning the game*
 *An live demonstration or video example of loosing the game*
 # Evaluation (20 Marks)
-*The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement: Game need more level or difficulty
 2. Improvement: Game need more variety of enemies
 3. Improvement: Need to add animation to the sprites
